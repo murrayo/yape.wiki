@@ -1,3 +1,17 @@
 Welcome to the yape wiki!
 
 For now we're just using this space to lay out a rough roadmap of what we want to do and how to get there.
+
+short time:
+* make yape installable via PIP (I have a prototype of those changes in https://github.com/kazamatzuri/yape/tree/packaging)
+* merge the docker integration in from (https://github.com/kazamatzuri/yape/tree/packaging)
+
+medium time:
+* add sar -d parsing/plotting
+* add solaris pbuttons support
+
+long time:
+* remove separation of extract/graph
+* more interactive UI that allows exploration of all the data at the same time, for that we need to:
+   * load all the data from the different source into one storage and present that in a UI
+   * use reduce to speed up visualization based on the resolution 
