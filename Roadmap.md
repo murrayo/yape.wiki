@@ -9,7 +9,9 @@ short time:
 medium time:
 * add sar -d parsing/plotting
 * add solaris pbuttons support
-* default intelligent charts to combine key metrics, eg CPU + glorefs (+ database r/s, w/s, await)
+* select to chart only intreasting disks, eg (DB, WIJ, Journal), or All.
+* default intelligent charts to combine key metrics, eg CPU + glorefs (+ interesting disks database r/s, w/s, await)
+
 
 long time:
 * remove separation of extract/graph
