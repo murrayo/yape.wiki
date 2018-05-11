@@ -7,6 +7,7 @@ short time:
 * merge the docker integration in from (https://github.com/kazamatzuri/yape/tree/packaging)
 
 medium time:
+* init file for defaults (chart size, etc)
 * add sar -d parsing/plotting
 * add solaris pbuttons support
 * select to chart only intreasting disks, eg (DB, WIJ, Journal), or All.
